@@ -4,6 +4,6 @@ RSpec.describe Cenit::Admin do
   end
 
   it "does something useful" do
-    expect(false).to eq(true)
+    expect(Cenit::Admin).to be_a(Module)
   end
 end

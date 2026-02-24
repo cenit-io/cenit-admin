@@ -1,7 +1,10 @@
 source "https://rubygems.org"
+ruby "3.2.2"
 
 # Specify your gem's dependencies in cenit-admin.gemspec
 gemspec
 
-gem "rake", "~> 12.0"
-gem "rspec", "~> 3.0"
+gem "rake", ">= 13.0"
+gem "rspec", "~> 3.13"
+gem "cenit-build_in_apps", git: "https://github.com/cenit-io/cenit-build_in_apps.git", branch: "codex/deps-ruby-rails-7-1-align"
+gem "cenit-oauth_app", git: "https://github.com/cenit-io/cenit-oauth_app.git", branch: "codex/deps-ruby-rails-7-1-align"

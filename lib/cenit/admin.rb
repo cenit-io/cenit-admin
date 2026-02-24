@@ -1,4 +1,6 @@
 require 'cenit/admin/version'
+require 'cenit/build_in_apps'
+require 'cenit/oauth_app'
 
 module Cenit
   module Admin
